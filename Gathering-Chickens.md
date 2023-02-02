@@ -47,12 +47,12 @@
 因此，如果您的鸡的 DNA 为`bbCCDDFFSSWW`，它将是一只骨头鸡。
 然而，这并不是获得骨头鸡的唯一可能性。
 由于等位基因有两种显性方式（纯合显性或杂合显性），
-C、D、F、S 或 W 基因中的任何一个链都可以具有至多一个隐性等位基因，使得这种鸡仍然是骨鸡：
+C、D、F、S 或 W 基因中的任何一个链都可以具有至多一个隐性等位基因，使得这种鸡仍然是骨头鸡：
 
-* bbCCDDFFSSWW -> 骨头鸡
-* bbCcDDFFSSWW -> 骨头鸡
-* bbCCDDFFSsWW -> 骨头鸡
-* bbCcDdFfSsWw -> 骨头鸡
+* `bbCCDDFFSSWW` -> 骨头鸡
+* `bbCcDDFFSSWW` -> 骨头鸡
+* `bbCCDDFFSsWW` -> 骨头鸡
+* `bbCcDdFfSsWw` -> 骨头鸡
 * 等等
 
 拥有一对以上的隐性等位基因会产生不同的鸡类型。

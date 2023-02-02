@@ -81,4 +81,4 @@ bc  | bbCc | bbcc
 
 恭喜！您现在已拥有开始繁殖所有类型的鸡所需的所有知识！
 不过，在开始创建资源之前还有一步，那就是
-[使用鼓舞室生产资源](https://github.com/CrispyXYZ/GeneticChickengineering-CN-RC30-Extended/wiki/Collecting-Resources)。
+[使用***鼓舞室***生产资源](https://github.com/CrispyXYZ/GeneticChickengineering-CN-RC30-Extended/wiki/Collecting-Resources)。
