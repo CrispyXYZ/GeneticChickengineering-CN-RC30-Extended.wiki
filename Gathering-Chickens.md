@@ -57,7 +57,7 @@ C、D、F、S 或 W 基因中的任何一个链都可以具有至多一个隐性
 
 拥有一对以上的隐性等位基因会产生不同的鸡类型。
 例如，`bbCcDDFFSSWW`将是一只骨头鸡，但`bbccDDFFSSWW`将是一只煤鸡。
-有关可用鸡的完整列表，请参见[序列表]((https://github.com/CrispyXYZ/GeneticChickengineering-CN-RC30-Extended/wiki/Sequencing-Guide)。
+有关可用鸡的完整列表，请参见[序列表](https://github.com/CrispyXYZ/GeneticChickengineering-CN-RC30-Extended/wiki/Sequencing-Guide)。
 
 ## 回到游戏内容
 
