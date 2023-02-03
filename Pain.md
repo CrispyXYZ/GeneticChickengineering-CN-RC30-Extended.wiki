@@ -1,20 +1,19 @@
-Pain is an optional difficulty modifier for GCE introduced in v1.2.0. When pain
-is enabled, GCE has a chance every 0.5 seconds to inflict 0.25 damage (1/8 of a
-heart) to a chicken that is processing (In the Excitation Chamber, in the
-Private Coop, or when chosen to analyze with the Genetic Sequencer). When a
-chicken has 0.25 health remaining, one of two things will happen. If
-`pain-kills` is disabled, then the machine will stop and wait for the Exhausted
-chicken to be removed from the machine. If `pain-kills` is enabled, then the
-chicken will continue to process, however if it is damaged by pain, it will die
-and be lost forever.
+## 伤害
 
-### Healing
+---
 
-There are two options for healing your chickens. One is to release your Pocket
-Chickens use splash potions of healing on them. This will be slow and resource
-intensive, likely. The other option is to use a machine in GCE that is only
-available when pain is enabled: the Restoration Chamber. The Restoration Chamber
-takes one Pocket Chicken plus an amount of wheat seeds and will heal the chicken
-over time. One wheat seed will heal 0.25 of a chicken's health. By default, each
-0.25 of health will take 2 seconds to heal, however this time interval is
-customizable in the server's configs.
+伤害是在v1.2.0中引入的可选难度修正选项。
+启用伤害后，每 0.5 秒会对正在处理的鸡造成 0.25 伤害，即1/8颗心
+(鼓舞室、鸡舍或基因测序仪内）。
+当一只鸡的生命值还剩 0.25 时，会发生以下两种情况之一。
+如果`pain-kills`被禁用，则机器将停止并等待将筋疲力尽的鸡从机器中取出。
+如果启用了伤害，那么小鸡会继续加工，但如果它被伤害杀死，它就会死去，永远消失。
+
+### 治疗
+
+有两种方法可以治愈你的鸡。
+一种是释放在你物品栏中的鸡，对它们使用喷溅治疗药水，但这可能会很慢并且需要大量资源。
+另一种选择是在 GCE 中使用仅在启用伤害时可用的机器：休息室。
+休息室需要一只装有鸡的袋子和一定量的小麦种子，并会随着时间的推移治愈鸡。
+一颗小麦种子可以治愈 0.25 生命值。
+默认情况下，每 0.25 的生命值需要 2 秒才能恢复，但是这个时间间隔可以在服务器的配置文件中自定义。
