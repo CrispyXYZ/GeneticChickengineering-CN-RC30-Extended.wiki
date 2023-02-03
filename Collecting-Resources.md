@@ -1,41 +1,37 @@
-You've almost made it to the end of the wiki, congratulations! Fortunately, this
-last step doesn't need its own mini lesson in genetics to explain. 😅
+## 收集资源
 
-The final step in producing recources with chickens is to craft an Excitation
-Chamber. The Excitation Chamber is what activates these recessive genes and
-allows resources to be harvested from your chicken. Each recessive allele will
-play a part in how fast a resource is generated: the fewer there are, the faster
-it will go. For the standard Excitation Chamber, this means that while a
-`BBCCDDFFSSWW` feather chicken will give one feather every 2 seconds, a
-`bbccddffssww` Netherite chicken will take a full 20 seconds per ingot. This
-also affects chickens of the same type. Each *heterozygous* gene a chicken has
-will add 2 seconds to the overall generation time. Therefore, while a
-`bbccDDFSSWW` coal chicken will generate 1 coal every 8 seconds, a
-`bbccDDFfSsWW` coal chicken will take 12 seconds, and a `bbccDdFfSsWw` coal
-chicken will take 16 seconds. While having various *heterozygous* genes in a
-chicken may be advantageous in some breeding situations, they do nothing but
-hinder the recource generation process, so be sure to selectively breed your
-resource chickens to avoid *heterozygous* genes. Below is a table of the range
-of processing times for each tier of chicken in both the standard and the
-Boosted Excitation Chambers:
+---
 
-.      | Standard | Boosted (x2)
------- | -------- | ------------
-Tier 0 |   2-14   |     1-7
-Tier 1 |   5-15   |     2-7
-Tier 2 |   8-16   |     4-8
-Tier 3 |  11-17   |     5-8
-Tier 4 |  14-18   |     7-9
-Tier 5 |  17-19   |     8-9
-Tier 6 |    20    |      10
+你已经快到wiki的结尾了，恭喜！
+幸运的是，最后一步不需要遗传学来解释。😅
 
-*Note: as of v1.1.0-1 (DEV 9), the base time (14) can be raised in the config,*
-*so these times may not be accurate if you play on a server that changes this*
+用鸡生产资源的最后一步是制作一个鼓舞室。
+鼓舞室的用途是激活这些隐性基因并允许你收集你的鸡所产生的资源。
+每个隐性等位基因都会影响资源的生成速度：隐性等位基因越少，生成的速度就越快。
+对于标准激发室，这意味着虽然`BBCCDDFFSSWW`羽毛鸡每 2 秒会产生一根羽毛。
+但`bbccddffssww`下界合金锭鸡每锭需要整整 20 秒。
+这也会影响同类型的鸡。鸡拥有的每个杂合基因将增加 2 秒的总生成时间。
+因此，虽然`bbccDDFSSWW`煤鸡每 8 秒会产生 1 个煤，但`bbccDDFfSsWW`煤鸡需要 12 秒，而`bbccDdFfSsWw`煤鸡需要 16 秒。
+虽然在鸡中拥有各种杂合基因在某些繁殖情况下可能是有利的，但它们只会阻碍资源生成过程.
+因此请务必选择性地繁殖您的资源鸡以避免杂合基因。
+下表列出了标准和加强版鼓舞室中每级基因与鸡的生产时间范围：
 
-See 
-[the sequence table](https://github.com/kii-chan-reloaded/GeneticChickengineering/wiki/Sequencing-Guide)
-for which resources are in each tier.
+级别 |   标准   |  加强版(x2)
+---- | -------- | ------------
+  0  |   2-14   |     1-7
+  1  |   5-15   |     2-7
+  2  |   8-16   |     4-8
+  3  |  11-17   |     5-8
+  4  |  14-18   |     7-9
+  5  |  17-19   |     8-9
+  6  |    20    |      10
 
-## You now know everything there is to know about breeding chickens!
+*注意：自v1.1.0-1起，基准时间(14)可在配置文件中修改，*
+*因此如果你在修改了配置的服务器上游玩时，这些时间可能并不准确。*
 
-Good luck!
+关于各个资源及其对应级别请见
+[序列表](https://github.com/kii-chan-reloaded/GeneticChickengineering/wiki/Sequencing-Guide)。
+
+**你现在知道关于养鸡的一切了！**
+
+祝你好运！
